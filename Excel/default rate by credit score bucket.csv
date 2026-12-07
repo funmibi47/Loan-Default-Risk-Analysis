@@ -1,0 +1,6 @@
+credit_score_bucket,total_default,total_loans,default_rate_percent
+520-599,57,116,49.14
+600-649,27,93,29.03
+650-699,21,75,28.00
+700-749,14,86,16.28
+750+,27,231,11.69
